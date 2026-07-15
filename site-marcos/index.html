@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcos Henrique Correa Lima | Android &amp; AOSP Developer</title>
+    <meta name="description" content="Portfolio of Marcos Henrique Correa Lima, Android and AOSP Developer specialized in Kotlin, Java, Android Framework, Jetpack Compose, and embedded systems." />
+    <meta name="author" content="Marcos Henrique Correa Lima" />
+    <meta name="keywords" content="Android Developer, AOSP Developer, Kotlin, Java, Android Framework, Jetpack Compose, Embedded Systems, Manaus" />
+    <meta property="og:title" content="Marcos Henrique Correa Lima | Android & AOSP Developer" />
+    <meta property="og:description" content="Android engineering from application interfaces to platform-level systems." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons-font@v13/font/simple-icons.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              brand: {
+                400: "#4ade80",
+                500: "#22c55e",
+                600: "#16a34a",
+              },
+            },
+            boxShadow: {
+              glow: "0 0 20px rgba(34,197,94,.4)",
+              terminal: "4px 4px 0px rgba(34,197,94,0.3)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="text-slate-800 dark:text-slate-200 overflow-x-hidden">
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+      <div class="absolute inset-0 grid-bg opacity-40"></div>
+    </div>
+
+    <div class="relative">
+      <header class="fixed top-0 left-0 right-0 z-50 border-b border-green-500/20 backdrop-blur-xl bg-white/90 dark:bg-[#050505]/90 transition-colors">
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-8 h-20">
+          <a href="#hero" class="text-xl font-black tracking-tight text-black dark:text-white hover:text-green-500 transition">
+            Marcos<span class="text-green-500">.</span>
+          </a>
+
+          <nav class="hidden lg:flex items-center gap-8 text-sm font-mono">
+            <a href="#about" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">About</a>
+            <a href="#skills" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">Skills</a>
+            <a href="#experience" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">Experience</a>
+            <a href="#work" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">Selected Work</a>
+            <a href="#education" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">Education</a>
+            <a href="#contact" class="text-gray-600 dark:text-gray-300 hover:text-green-500 dark:hover:text-green-400 transition">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-4">
+            <div class="hidden lg:flex items-center gap-3">
+              <a href="mailto:marcoshenrique333@gmail.com" class="rounded-none border border-slate-300 dark:border-white/20 p-2 text-black dark:text-white hover:bg-slate-100 dark:hover:bg-white/10 transition" aria-label="Email">
+                <i class="si si-gmail text-lg"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/marcos-henrique-correa-lima-78b438179/" target="_blank" rel="noreferrer" class="rounded-none bg-[#0A66C2] p-2 text-white hover:bg-[#004182] transition" aria-label="LinkedIn">
+                <i class="si si-linkedin text-lg"></i>
+              </a>
+            </div>
+
+            <button id="themeToggle" class="rounded-none border border-green-500/40 p-2 text-green-600 dark:text-green-500 hover:bg-green-500/10 transition bg-transparent" aria-label="Toggle Dark Mode">
+              <svg id="themeIcon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </button>
+
+            <button id="menuButton" class="lg:hidden p-2 text-green-600 dark:text-green-500 hover:text-green-400 border border-transparent" aria-label="Open navigation">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-green-500/20 bg-white dark:bg-[#050505]">
+          <div class="flex flex-col p-6 gap-5 font-mono text-sm">
+            <a href="#about" class="text-gray-700 dark:text-gray-300 hover:text-green-500">About</a>
+            <a href="#skills" class="text-gray-700 dark:text-gray-300 hover:text-green-500">Skills</a>
+            <a href="#experience" class="text-gray-700 dark:text-gray-300 hover:text-green-500">Experience</a>
+            <a href="#work" class="text-gray-700 dark:text-gray-300 hover:text-green-500">Selected Work</a>
+            <a href="#education" class="text-gray-700 dark:text-gray-300 hover:text-green-500">Education</a>
+            <a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-green-500">Contact</a>
+
+            <hr class="border-green-500/20 my-2" />
+
+            <div class="flex gap-6">
+              <a href="mailto:marcoshenrique333@gmail.com" class="text-black dark:text-white hover:opacity-70 transition" aria-label="Email"><i class="si si-gmail text-2xl"></i></a>
+              <a href="https://www.linkedin.com/in/marcos-henrique-correa-lima-78b438179/" target="_blank" rel="noreferrer" class="text-[#0A66C2] hover:opacity-70 transition" aria-label="LinkedIn"><i class="si si-linkedin text-2xl"></i></a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="hero" class="pt-36 lg:pt-48 pb-20 relative overflow-hidden">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
+            <div class="animate-fade mb-12 lg:mb-20">
+              <span class="inline-flex items-center border border-green-500/40 bg-black px-4 py-2 text-sm text-green-400 font-mono mb-8 rounded-none">
+                &gt;_ Android &amp; AOSP Developer
+              </span>
+
+              <h1 class="text-4xl md:text-5xl lg:text-7xl font-mono font-bold tracking-tighter leading-tight text-slate-900 dark:text-white max-w-5xl">
+                Building <span class="gradient-text">reliable Android experiences</span> from application UI to platform-level systems.
+              </h1>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+              <div class="animate-fade">
+                <p class="text-xl text-slate-600 dark:text-gray-400 leading-9 max-w-2xl font-mono text-sm">
+                  I'm <strong class="text-slate-900 dark:text-white">Marcos Henrique Correa Lima</strong>, an Android developer with 4+ years of experience working with native applications, <strong class="text-slate-900 dark:text-white">AOSP, Android Framework, and embedded devices</strong>. Based in Manaus, Brazil.
+                </p>
+
+                <div class="mt-12 flex flex-wrap gap-5">
+                  <a href="#experience" class="rounded-none px-7 py-4 bg-green-600 hover:bg-green-500 text-white font-bold transition font-mono border border-green-400">View Experience</a>
+                  <a href="https://www.linkedin.com/in/marcos-henrique-correa-lima-78b438179/" target="_blank" rel="noreferrer" class="rounded-none border border-green-500/40 text-green-400 hover:border-green-400 px-7 py-4 hover:bg-white/5 transition font-mono">LinkedIn</a>
+                  <a href="mailto:marcoshenrique333@gmail.com" class="rounded-none border border-green-500/40 text-green-400 hover:border-green-400 px-7 py-4 hover:bg-white/5 transition font-mono">Email</a>
+                </div>
+
+                <div class="flex flex-wrap gap-x-10 lg:gap-x-16 gap-y-8 mt-16 border-t border-green-500/20 pt-8">
+                  <div>
+                    <h3 class="text-3xl lg:text-4xl font-mono font-bold text-green-400">4+</h3>
+                    <p class="text-gray-500 mt-2 font-mono text-xs uppercase tracking-widest">Years in Android</p>
+                  </div>
+                  <div>
+                    <h3 class="text-3xl lg:text-4xl font-mono font-bold text-green-400">App + Platform</h3>
+                    <p class="text-gray-500 mt-2 font-mono text-xs uppercase tracking-widest">End-to-end Perspective</p>
+                  </div>
+                  <div>
+                    <h3 class="text-3xl lg:text-4xl font-mono font-bold text-green-400">Kotlin / Java</h3>
+                    <p class="text-gray-500 mt-2 font-mono text-xs uppercase tracking-widest">Primary Languages</p>
+                  </div>
+                  <div>
+                    <h3 class="text-3xl lg:text-4xl font-mono font-bold text-green-400">AOSP</h3>
+                    <p class="text-gray-500 mt-2 font-mono text-xs uppercase tracking-widest">Framework &amp; Embedded Focus</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative lg:mb-16 mt-12 lg:mt-0 z-10 w-full flex flex-col gap-6 min-w-0">
+                <div class="glass rounded-none p-5 md:p-8 w-full bg-white dark:bg-[#050505] overflow-hidden">
+                  <div class="flex items-center justify-between mb-8 border-b border-green-500/20 pb-4">
+                    <h3 class="font-bold text-xl font-mono text-slate-900 dark:text-white">Engineering Focus</h3>
+                    <span class="border border-green-500/30 text-green-600 dark:text-green-400 px-3 py-1 text-xs font-mono bg-slate-100 dark:bg-black">Android / AOSP</span>
+                  </div>
+                  <pre class="text-xs md:text-sm leading-8 overflow-x-auto text-slate-800 dark:text-slate-300 font-mono"><span class="text-blue-700 dark:text-orange-400 font-bold">object</span> <span class="text-slate-900 dark:text-yellow-200">Marcos</span> <span class="text-slate-500 dark:text-slate-400">:</span> <span class="text-slate-900 dark:text-yellow-200">AndroidDeveloper</span><span class="text-slate-500 dark:text-slate-400">() {</span>
+
+    <span class="text-blue-700 dark:text-orange-400 font-bold">val</span> <span class="text-purple-700 dark:text-purple-300">focus</span> <span class="text-slate-500 dark:text-slate-400">=</span> <span class="text-slate-900 dark:text-yellow-200">listOf</span><span class="text-slate-500 dark:text-slate-400">(</span>
+        <span class="text-green-700 dark:text-emerald-400">"Android Applications"</span><span class="text-slate-500 dark:text-slate-400">,</span>
+        <span class="text-green-700 dark:text-emerald-400">"AOSP &amp; Android Framework"</span><span class="text-slate-500 dark:text-slate-400">,</span>
+        <span class="text-green-700 dark:text-emerald-400">"Embedded Systems"</span>
+    <span class="text-slate-500 dark:text-slate-400">)</span>
+
+    <span class="text-blue-700 dark:text-orange-400 font-bold">val</span> <span class="text-purple-700 dark:text-purple-300">stack</span> <span class="text-slate-500 dark:text-slate-400">=</span> <span class="text-slate-900 dark:text-yellow-200">listOf</span><span class="text-slate-500 dark:text-slate-400">(</span>
+        <span class="text-green-700 dark:text-emerald-400">"Kotlin"</span><span class="text-slate-500 dark:text-slate-400">,</span> <span class="text-green-700 dark:text-emerald-400">"Java"</span><span class="text-slate-500 dark:text-slate-400">,</span>
+        <span class="text-green-700 dark:text-emerald-400">"Jetpack Compose"</span><span class="text-slate-500 dark:text-slate-400">,</span>
+        <span class="text-green-700 dark:text-emerald-400">"Gradle"</span>
+    <span class="text-slate-500 dark:text-slate-400">)</span>
+
+    <span class="text-blue-700 dark:text-orange-400 font-bold">fun</span> <span class="text-slate-900 dark:text-yellow-200">approach</span><span class="text-slate-500 dark:text-slate-400">() =</span>
+        <span class="text-green-700 dark:text-emerald-400">"Understand. Build. Validate."</span>
+<span class="text-slate-500 dark:text-slate-400">}</span></pre>
+                </div>
+
+                <div class="relative z-20 glass bg-white dark:bg-[#050505] rounded-none p-6 w-full lg:max-w-sm shadow-terminal border border-green-500/50 border-l-4 border-l-green-500">
+                  <p class="text-xs text-green-600 dark:text-green-400 font-mono uppercase tracking-widest">&gt;_ Recent focus</p>
+                  <h4 class="font-bold mt-2 text-slate-900 dark:text-white font-mono text-lg">Android Development at SiDi</h4>
+                  <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-gray-400 font-mono">Kotlin, Java, AOSP, Android Framework, embedded devices, and platform-level investigation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="max-w-3xl">
+              <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">About Me</span>
+
+              <h2 class="section-title mt-6">Android engineering beyond the application layer.</h2>
+
+              <p class="section-subtitle mt-8">My experience spans native Android application development and platform-level engineering, from user-facing features to AOSP and Android Framework customization for embedded devices.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-10 mt-20">
+              <div class="lg:col-span-2">
+                <div class="glass rounded-none p-10">
+                  <h3 class="text-2xl font-bold">Who I Am</h3>
+
+                  <div class="mt-8 space-y-7 text-slate-600 dark:text-slate-400 leading-8">
+                    <p>I'm an Android developer with 4+ years of experience working with native applications, AOSP, Android Framework, and embedded devices. I work with Kotlin and Java to implement user-facing features, architecture components, system integrations, and Android Framework customizations.</p>
+                    <p>I enjoy investigating complex behavior across the Android stack, understanding how components interact, and turning that knowledge into maintainable solutions. My approach combines practical architecture, careful debugging, automated testing, and clear collaboration.</p>
+                    <p>I hold a degree in Electronic Engineering from the Amazonas State University (UEA), completed in 2022, which supports a systems-oriented approach to software, embedded devices, and technical problem solving.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="glass rounded-none p-8 h-full">
+                  <h3 class="text-xl font-bold">Core Strengths</h3>
+
+                  <div class="mt-8 space-y-5">
+                    <div>
+                      <h4 class="font-semibold">Android Applications</h4>
+                      <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm leading-7">Native apps, Jetpack Compose, XML Views, state management and lifecycle-aware components.</p>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold">AOSP &amp; Platform</h4>
+                      <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm leading-7">Android Framework customization, system apps, services and embedded device integration.</p>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold">Debugging &amp; Investigation</h4>
+                      <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm leading-7">Root-cause analysis across application and platform layers using ADB and system tooling.</p>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold">Collaboration</h4>
+                      <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm leading-7">Code review, testing, and clear communication in cross-functional engineering teams.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pb-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="glass rounded-none p-12">
+              <div class="max-w-4xl">
+                <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Engineering Philosophy</span>
+                <h2 class="text-4xl font-black mt-6">Understand the system before you change it.</h2>
+              </div>
+
+              <div class="grid lg:grid-cols-2 gap-10 mt-16">
+                <div class="space-y-8">
+                  <div>
+                    <h3 class="font-bold text-xl">Understand before building</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400 leading-8">Solid Android work starts with understanding how components, services and the framework actually behave, not just how they're documented.</p>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-xl">Validate through testing</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400 leading-8">Unit tests, careful debugging and code review keep application and platform changes reliable across devices.</p>
+                  </div>
+                </div>
+
+                <div class="space-y-8">
+                  <div>
+                    <h3 class="font-bold text-xl">Investigate root causes</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400 leading-8">Issues that span application and platform layers deserve investigation with ADB and system tooling, not workarounds.</p>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-xl">Collaborate across layers</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400 leading-8">Application, framework and embedded work touches many teams; clear communication keeps delivery moving.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Core Technical Skills</span>
+
+            <h2 class="section-title mt-6">Native Android development with platform-level depth.</h2>
+
+            <p class="section-subtitle mt-8">Technologies and practices used across application, framework, and embedded Android work.</p>
+
+            <div class="grid lg:grid-cols-2 gap-8 mt-20">
+              <div class="glass rounded-none p-8 skill-chip">
+                <h3 class="text-2xl font-bold">Android Applications</h3>
+                <div class="flex flex-wrap gap-3 mt-8">
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Kotlin</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Java</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Jetpack Compose</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">XML Views</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Android SDK</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Coroutines</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Flow</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">MVVM</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Hilt</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Room</span>
+                </div>
+              </div>
+
+              <div class="glass rounded-none p-8 skill-chip">
+                <h3 class="text-2xl font-bold">AOSP &amp; Android Framework</h3>
+                <div class="flex flex-wrap gap-3 mt-8">
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">AOSP</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Android Framework</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">System Apps</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Services</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Broadcasts</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Multi-user</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">ADB</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Gradle</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Git</span>
+                  <span class="px-4 py-2 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Gerrit</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Professional Experience</span>
+
+            <h2 class="section-title mt-6">From native Android applications to embedded platform engineering.</h2>
+
+            <p class="section-subtitle mt-8">My career combines native Android application development with AOSP and Android Framework engineering, giving me an end-to-end perspective from the app layer down to embedded, platform-level systems.</p>
+
+            <div class="mt-20 space-y-12">
+              <article class="experience-card glass rounded-none p-10">
+                <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-4">
+                      <span class="px-4 py-2 bg-green-500/20 text-green-600 dark:text-green-300 text-sm">Most Recent</span>
+                      <span class="text-slate-500">2024 — Present · Manaus, Brazil</span>
+                    </div>
+                    <h3 class="text-3xl font-black mt-6">SiDi</h3>
+                    <p class="text-xl text-green-600 dark:text-green-300 mt-2">Android Developer</p>
+                  </div>
+                  <div class="lg:text-right">
+                    <div class="text-sm uppercase tracking-widest text-slate-500">Domains</div>
+                    <div class="mt-3 flex flex-wrap gap-2 lg:justify-end">
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Android</span>
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">AOSP</span>
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Platform</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-12">
+                  <h4 class="font-bold text-lg">Mission</h4>
+                  <p class="mt-4 text-slate-600 dark:text-slate-400 leading-8">Develop and maintain Android features using Kotlin and Java across application and platform-related contexts, investigating system behavior and collaborating on solutions involving Android components, device integration, and product requirements.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-10 mt-12">
+                  <div>
+                    <h4 class="font-bold">Application &amp; Platform</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Develop and maintain Android features using Kotlin and Java across application and platform-related contexts.</li>
+                      <li>Investigate system behavior and collaborate on solutions involving Android components, device integration, and product requirements.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Quality</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Contribute to code quality through debugging, reviews, testing, and maintainable implementation practices.</li>
+                      <li>Work with Android, Kotlin, Java, AOSP, Gradle and unit testing across the stack.</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <article class="experience-card glass rounded-none p-10">
+                <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-4">
+                      <span class="text-slate-500">2022 — 2024 · Manaus, Brazil</span>
+                    </div>
+                    <h3 class="text-3xl font-black mt-6">INDT</h3>
+                    <p class="text-xl text-green-600 dark:text-green-300 mt-2">Android Embedded Developer</p>
+                  </div>
+                  <div class="lg:text-right">
+                    <div class="text-sm uppercase tracking-widest text-slate-500">Domains</div>
+                    <div class="mt-3 flex flex-wrap gap-2 lg:justify-end">
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">AOSP</span>
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Embedded</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-12">
+                  <h4 class="font-bold text-lg">Mission</h4>
+                  <p class="mt-4 text-slate-600 dark:text-slate-400 leading-8">Developed and customized Android and AOSP components for embedded-device projects, working with system applications, Android Framework behavior, build configuration, debugging, and platform integration.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-10 mt-12">
+                  <div>
+                    <h4 class="font-bold">Platform Work</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Developed and customized Android and AOSP components for embedded-device projects.</li>
+                      <li>Worked with system applications, Android Framework behavior, build configuration, debugging, and platform integration.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Analysis &amp; Delivery</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Analyzed issues across multiple layers of the Android stack and supported feature delivery in collaborative teams.</li>
+                      <li>Used AOSP, Android Framework, Java, Kotlin, embedded Android and Git.</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <article class="experience-card glass rounded-none p-10">
+                <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-4">
+                      <span class="text-slate-500">2021 — 2022 · Manaus, Brazil</span>
+                    </div>
+                    <h3 class="text-3xl font-black mt-6">INDT</h3>
+                    <p class="text-xl text-green-600 dark:text-green-300 mt-2">Android Development Intern</p>
+                  </div>
+                  <div class="lg:text-right">
+                    <div class="text-sm uppercase tracking-widest text-slate-500">Domains</div>
+                    <div class="mt-3 flex flex-wrap gap-2 lg:justify-end">
+                      <span class="px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Android</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-12">
+                  <h4 class="font-bold text-lg">Mission</h4>
+                  <p class="mt-4 text-slate-600 dark:text-slate-400 leading-8">Supported native Android application development and learned professional software engineering workflows, implementing features, fixing defects, and participating in testing, code review, and team ceremonies.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-10 mt-12">
+                  <div>
+                    <h4 class="font-bold">Foundations</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Implemented features, fixed defects, and participated in testing, code review, and team ceremonies.</li>
+                      <li>Built a strong foundation in Android, Kotlin, Java, version control, and collaborative development.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Tools</h4>
+                    <ul class="mt-5 space-y-4 text-slate-600 dark:text-slate-400 leading-8 list-disc ml-5">
+                      <li>Android SDK, Kotlin, Java, Git and Agile development practices.</li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="work" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Selected Work</span>
+
+            <h2 class="section-title mt-6">Representative engineering areas.</h2>
+
+            <p class="section-subtitle mt-8">High-level examples that communicate technical depth across application, platform, and embedded Android engineering.</p>
+
+            <div class="grid lg:grid-cols-2 gap-8 mt-20">
+              <article class="project-card glass rounded-none p-10">
+                <div class="flex items-start justify-between">
+                  <div>
+                    <span class="text-green-600 dark:text-green-400 text-sm">Platform</span>
+                    <h3 class="text-2xl font-black mt-3">Android Platform Customization</h3>
+                  </div>
+                  <div class="text-3xl">⚙️</div>
+                </div>
+
+                <p class="mt-8 text-slate-600 dark:text-slate-400 leading-8">System-level Android work involving AOSP behavior, framework components, system applications, services, broadcasts, package management, input methods, and device-specific integration.</p>
+
+                <div class="flex flex-wrap gap-3 mt-8">
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">AOSP</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Android Framework</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Java</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Gradle</span>
+                </div>
+              </article>
+
+              <article class="project-card glass rounded-none p-10">
+                <div class="flex items-start justify-between">
+                  <div>
+                    <span class="text-green-600 dark:text-green-400 text-sm">Applications</span>
+                    <h3 class="text-2xl font-black mt-3">Native Android Architecture</h3>
+                  </div>
+                  <div class="text-3xl">📱</div>
+                </div>
+
+                <p class="mt-8 text-slate-600 dark:text-slate-400 leading-8">Application development with Kotlin, Jetpack Compose and XML, reactive state, dependency injection, navigation, local persistence, and lifecycle-aware components.</p>
+
+                <div class="flex flex-wrap gap-3 mt-8">
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Kotlin</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Compose</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">MVVM</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Hilt</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Room</span>
+                </div>
+              </article>
+
+              <article class="project-card glass rounded-none p-10 lg:col-span-2">
+                <div class="flex items-start justify-between">
+                  <div>
+                    <span class="text-green-600 dark:text-green-400 text-sm">Embedded</span>
+                    <h3 class="text-2xl font-black mt-3">Device &amp; System Integration</h3>
+                  </div>
+                  <div class="text-3xl">🔧</div>
+                </div>
+
+                <p class="mt-8 text-slate-600 dark:text-slate-400 leading-8">Debugging and integration across application and platform layers, including component communication, device behavior, build configuration, and Android system tooling.</p>
+
+                <div class="flex flex-wrap gap-3 mt-8">
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Embedded Android</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">ADB</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Git</span>
+                  <span class="skill-chip px-3 py-1 bg-slate-100 dark:bg-black border border-green-500/40 text-green-600 dark:text-green-400 font-mono text-xs rounded-none">Gerrit</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="education" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="glass rounded-none p-12">
+              <div class="grid lg:grid-cols-3 gap-10">
+                <div>
+                  <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Education</span>
+                  <h2 class="text-4xl font-black mt-6">Engineering foundation applied to Android systems.</h2>
+                </div>
+
+                <div class="lg:col-span-2">
+                  <div class="rounded-none bg-slate-200 dark:bg-slate-900/50 p-8">
+                    <p class="text-green-600 dark:text-green-400 text-sm">Amazonas State University — UEA</p>
+                    <h3 class="text-2xl font-black mt-3">Bachelor's Degree in Electronic Engineering</h3>
+                    <p class="mt-3 text-slate-500">Completed in 2022 · Manaus, Brazil</p>
+                    <p class="mt-4 text-slate-600 dark:text-slate-400 leading-8">The degree supports a systems-oriented approach to software, embedded devices, debugging, and technical problem solving.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="glass rounded-none p-12">
+              <div class="grid lg:grid-cols-3 gap-10">
+                <div>
+                  <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Engineering Impact</span>
+                  <h2 class="text-4xl font-black mt-6">Building Android software that holds up in production.</h2>
+                </div>
+
+                <div class="lg:col-span-2 grid md:grid-cols-2 gap-8">
+                  <div class="rounded-none bg-slate-200 dark:bg-slate-900/50 p-6">
+                    <h3 class="text-3xl font-black gradient-text">4+</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400">Years developing native Android applications and platform-level systems.</p>
+                  </div>
+                  <div class="rounded-none bg-slate-200 dark:bg-slate-900/50 p-6">
+                    <h3 class="text-3xl font-black gradient-text">AOSP</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400">Deep platform and embedded Android experience across two companies.</p>
+                  </div>
+                  <div class="rounded-none bg-slate-200 dark:bg-slate-900/50 p-6">
+                    <h3 class="text-3xl font-black gradient-text">App + Platform</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400">End-to-end perspective spanning application UI down to Android Framework internals.</p>
+                  </div>
+                  <div class="rounded-none bg-slate-200 dark:bg-slate-900/50 p-6">
+                    <h3 class="text-3xl font-black gradient-text">2022</h3>
+                    <p class="mt-3 text-slate-600 dark:text-slate-400">Bachelor's Degree in Electronic Engineering, Amazonas State University (UEA).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="py-32">
+          <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+              <span class="uppercase tracking-[0.25em] text-green-400 text-sm font-semibold">Contact</span>
+              <h2 class="text-5xl font-black mt-6">Let's talk about Android, AOSP, or embedded systems.</h2>
+              <p class="mt-8 text-xl text-slate-600 dark:text-slate-400 leading-8">I'm interested in Android engineering opportunities spanning applications, platform-level work, and embedded systems.</p>
+
+              <div class="mt-10 flex flex-wrap items-center justify-center gap-5">
+                <a href="mailto:marcoshenrique333@gmail.com" class="rounded-none px-8 py-4 bg-green-600 hover:bg-green-500 text-white font-bold transition font-mono border border-green-400">Send an Email</a>
+                <a href="https://www.linkedin.com/in/marcos-henrique-correa-lima-78b438179/" target="_blank" rel="noreferrer" class="rounded-none border border-green-500/40 text-green-400 hover:border-green-400 px-8 py-4 hover:bg-white/5 transition font-mono">Connect on LinkedIn</a>
+              </div>
+
+              <div class="mt-12 flex items-center justify-center gap-4">
+                <a href="mailto:marcoshenrique333@gmail.com" class="rounded-none border border-slate-300 dark:border-white/20 p-3 hover:bg-slate-100 dark:hover:bg-white/10 transition flex items-center text-black dark:text-white" aria-label="Email"><i class="si si-gmail text-xl"></i></a>
+                <a href="https://www.linkedin.com/in/marcos-henrique-correa-lima-78b438179/" target="_blank" rel="noreferrer" class="rounded-none bg-[#0A66C2] p-3 text-white hover:bg-[#004182] transition flex items-center" aria-label="LinkedIn"><i class="si si-linkedin text-xl"></i></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/5 py-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-500">
+          <p>© 2026 Marcos Henrique Correa Lima. Android &amp; AOSP Developer.</p>
+          <p>Android Applications • AOSP &amp; Android Framework • Embedded Systems</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
